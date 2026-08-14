@@ -1,0 +1,7 @@
+control_id,control_name,severity,control_objective
+CTRL-01,Authority evidence complete,High,Prevent changes without sufficient authority evidence
+CTRL-03,Removal within target,High,Limit access following a removal instruction
+CTRL-02,Scope within authority,High,Prevent broader access than supported by the instruction
+CTRL-04,Repeat amendment monitoring,Medium,Identify unstable or unusual amendment patterns
+CTRL-05,Enhanced unrestricted check,High,Apply enhanced checking to broader permissions
+CTRL-06,IT ticket ageing review,Medium,Identify unresolved technical amendments

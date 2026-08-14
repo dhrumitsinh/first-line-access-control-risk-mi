@@ -1,0 +1,8 @@
+{
+  "name": "First-Line Control MI",
+  "dataColors": ["#006B5E", "#18A999", "#3A86FF", "#F2A900", "#C73E1D", "#5F6F79"],
+  "background": "#F5F7F8",
+  "foreground": "#17242D",
+  "tableAccent": "#006B5E"
+}
+

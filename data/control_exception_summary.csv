@@ -1,0 +1,7 @@
+control_id,severity,exception_events,open_exceptions,avg_remediation_hours
+CTRL-01,High,9083,1231,10.3
+CTRL-03,High,3014,411,10.2
+CTRL-02,High,2536,310,10.5
+CTRL-04,Medium,1655,209,7.9
+CTRL-05,High,668,96,10.3
+CTRL-06,Medium,450,73,8.0

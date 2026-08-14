@@ -1,0 +1,301 @@
+firm_id,firm_name,legal_structure,firm_risk_band,region
+F0001,Synthetic Advisory Firm 001,LLP,Medium,North
+F0002,Synthetic Advisory Firm 002,Partnership,Medium,Midlands
+F0003,Synthetic Advisory Firm 003,Limited Company,High,South
+F0004,Synthetic Advisory Firm 004,LLP,Low,London
+F0005,Synthetic Advisory Firm 005,Partnership,Medium,Scotland
+F0006,Synthetic Advisory Firm 006,Limited Company,Medium,North
+F0007,Synthetic Advisory Firm 007,LLP,High,Midlands
+F0008,Synthetic Advisory Firm 008,Partnership,Low,South
+F0009,Synthetic Advisory Firm 009,Limited Company,Medium,London
+F0010,Synthetic Advisory Firm 010,LLP,Medium,Scotland
+F0011,Synthetic Advisory Firm 011,Partnership,High,North
+F0012,Synthetic Advisory Firm 012,Limited Company,Low,Midlands
+F0013,Synthetic Advisory Firm 013,LLP,Medium,South
+F0014,Synthetic Advisory Firm 014,Partnership,Medium,London
+F0015,Synthetic Advisory Firm 015,Limited Company,High,Scotland
+F0016,Synthetic Advisory Firm 016,LLP,Low,North
+F0017,Synthetic Advisory Firm 017,Partnership,Medium,Midlands
+F0018,Synthetic Advisory Firm 018,Limited Company,Medium,South
+F0019,Synthetic Advisory Firm 019,LLP,High,London
+F0020,Synthetic Advisory Firm 020,Partnership,Low,Scotland
+F0021,Synthetic Advisory Firm 021,Limited Company,Medium,North
+F0022,Synthetic Advisory Firm 022,LLP,Medium,Midlands
+F0023,Synthetic Advisory Firm 023,Partnership,High,South
+F0024,Synthetic Advisory Firm 024,Limited Company,Low,London
+F0025,Synthetic Advisory Firm 025,LLP,Medium,Scotland
+F0026,Synthetic Advisory Firm 026,Partnership,Medium,North
+F0027,Synthetic Advisory Firm 027,Limited Company,High,Midlands
+F0028,Synthetic Advisory Firm 028,LLP,Low,South
+F0029,Synthetic Advisory Firm 029,Partnership,Medium,London
+F0030,Synthetic Advisory Firm 030,Limited Company,Medium,Scotland
+F0031,Synthetic Advisory Firm 031,LLP,High,North
+F0032,Synthetic Advisory Firm 032,Partnership,Low,Midlands
+F0033,Synthetic Advisory Firm 033,Limited Company,Medium,South
+F0034,Synthetic Advisory Firm 034,LLP,Medium,London
+F0035,Synthetic Advisory Firm 035,Partnership,High,Scotland
+F0036,Synthetic Advisory Firm 036,Limited Company,Low,North
+F0037,Synthetic Advisory Firm 037,LLP,Medium,Midlands
+F0038,Synthetic Advisory Firm 038,Partnership,Medium,South
+F0039,Synthetic Advisory Firm 039,Limited Company,High,London
+F0040,Synthetic Advisory Firm 040,LLP,Low,Scotland
+F0041,Synthetic Advisory Firm 041,Partnership,Medium,North
+F0042,Synthetic Advisory Firm 042,Limited Company,Medium,Midlands
+F0043,Synthetic Advisory Firm 043,LLP,High,South
+F0044,Synthetic Advisory Firm 044,Partnership,Low,London
+F0045,Synthetic Advisory Firm 045,Limited Company,Medium,Scotland
+F0046,Synthetic Advisory Firm 046,LLP,Medium,North
+F0047,Synthetic Advisory Firm 047,Partnership,High,Midlands
+F0048,Synthetic Advisory Firm 048,Limited Company,Low,South
+F0049,Synthetic Advisory Firm 049,LLP,Medium,London
+F0050,Synthetic Advisory Firm 050,Partnership,Medium,Scotland
+F0051,Synthetic Advisory Firm 051,Limited Company,High,North
+F0052,Synthetic Advisory Firm 052,LLP,Low,Midlands
+F0053,Synthetic Advisory Firm 053,Partnership,Medium,South
+F0054,Synthetic Advisory Firm 054,Limited Company,Medium,London
+F0055,Synthetic Advisory Firm 055,LLP,High,Scotland
+F0056,Synthetic Advisory Firm 056,Partnership,Low,North
+F0057,Synthetic Advisory Firm 057,Limited Company,Medium,Midlands
+F0058,Synthetic Advisory Firm 058,LLP,Medium,South
+F0059,Synthetic Advisory Firm 059,Partnership,High,London
+F0060,Synthetic Advisory Firm 060,Limited Company,Low,Scotland
+F0061,Synthetic Advisory Firm 061,LLP,Medium,North
+F0062,Synthetic Advisory Firm 062,Partnership,Medium,Midlands
+F0063,Synthetic Advisory Firm 063,Limited Company,High,South
+F0064,Synthetic Advisory Firm 064,LLP,Low,London
+F0065,Synthetic Advisory Firm 065,Partnership,Medium,Scotland
+F0066,Synthetic Advisory Firm 066,Limited Company,Medium,North
+F0067,Synthetic Advisory Firm 067,LLP,High,Midlands
+F0068,Synthetic Advisory Firm 068,Partnership,Low,South
+F0069,Synthetic Advisory Firm 069,Limited Company,Medium,London
+F0070,Synthetic Advisory Firm 070,LLP,Medium,Scotland
+F0071,Synthetic Advisory Firm 071,Partnership,High,North
+F0072,Synthetic Advisory Firm 072,Limited Company,Low,Midlands
+F0073,Synthetic Advisory Firm 073,LLP,Medium,South
+F0074,Synthetic Advisory Firm 074,Partnership,Medium,London
+F0075,Synthetic Advisory Firm 075,Limited Company,High,Scotland
+F0076,Synthetic Advisory Firm 076,LLP,Low,North
+F0077,Synthetic Advisory Firm 077,Partnership,Medium,Midlands
+F0078,Synthetic Advisory Firm 078,Limited Company,Medium,South
+F0079,Synthetic Advisory Firm 079,LLP,High,London
+F0080,Synthetic Advisory Firm 080,Partnership,Low,Scotland
+F0081,Synthetic Advisory Firm 081,Limited Company,Medium,North
+F0082,Synthetic Advisory Firm 082,LLP,Medium,Midlands
+F0083,Synthetic Advisory Firm 083,Partnership,High,South
+F0084,Synthetic Advisory Firm 084,Limited Company,Low,London
+F0085,Synthetic Advisory Firm 085,LLP,Medium,Scotland
+F0086,Synthetic Advisory Firm 086,Partnership,Medium,North
+F0087,Synthetic Advisory Firm 087,Limited Company,High,Midlands
+F0088,Synthetic Advisory Firm 088,LLP,Low,South
+F0089,Synthetic Advisory Firm 089,Partnership,Medium,London
+F0090,Synthetic Advisory Firm 090,Limited Company,Medium,Scotland
+F0091,Synthetic Advisory Firm 091,LLP,High,North
+F0092,Synthetic Advisory Firm 092,Partnership,Low,Midlands
+F0093,Synthetic Advisory Firm 093,Limited Company,Medium,South
+F0094,Synthetic Advisory Firm 094,LLP,Medium,London
+F0095,Synthetic Advisory Firm 095,Partnership,High,Scotland
+F0096,Synthetic Advisory Firm 096,Limited Company,Low,North
+F0097,Synthetic Advisory Firm 097,LLP,Medium,Midlands
+F0098,Synthetic Advisory Firm 098,Partnership,Medium,South
+F0099,Synthetic Advisory Firm 099,Limited Company,High,London
+F0100,Synthetic Advisory Firm 100,LLP,Low,Scotland
+F0101,Synthetic Advisory Firm 101,Partnership,Medium,North
+F0102,Synthetic Advisory Firm 102,Limited Company,Medium,Midlands
+F0103,Synthetic Advisory Firm 103,LLP,High,South
+F0104,Synthetic Advisory Firm 104,Partnership,Low,London
+F0105,Synthetic Advisory Firm 105,Limited Company,Medium,Scotland
+F0106,Synthetic Advisory Firm 106,LLP,Medium,North
+F0107,Synthetic Advisory Firm 107,Partnership,High,Midlands
+F0108,Synthetic Advisory Firm 108,Limited Company,Low,South
+F0109,Synthetic Advisory Firm 109,LLP,Medium,London
+F0110,Synthetic Advisory Firm 110,Partnership,Medium,Scotland
+F0111,Synthetic Advisory Firm 111,Limited Company,High,North
+F0112,Synthetic Advisory Firm 112,LLP,Low,Midlands
+F0113,Synthetic Advisory Firm 113,Partnership,Medium,South
+F0114,Synthetic Advisory Firm 114,Limited Company,Medium,London
+F0115,Synthetic Advisory Firm 115,LLP,High,Scotland
+F0116,Synthetic Advisory Firm 116,Partnership,Low,North
+F0117,Synthetic Advisory Firm 117,Limited Company,Medium,Midlands
+F0118,Synthetic Advisory Firm 118,LLP,Medium,South
+F0119,Synthetic Advisory Firm 119,Partnership,High,London
+F0120,Synthetic Advisory Firm 120,Limited Company,Low,Scotland
+F0121,Synthetic Advisory Firm 121,LLP,Medium,North
+F0122,Synthetic Advisory Firm 122,Partnership,Medium,Midlands
+F0123,Synthetic Advisory Firm 123,Limited Company,High,South
+F0124,Synthetic Advisory Firm 124,LLP,Low,London
+F0125,Synthetic Advisory Firm 125,Partnership,Medium,Scotland
+F0126,Synthetic Advisory Firm 126,Limited Company,Medium,North
+F0127,Synthetic Advisory Firm 127,LLP,High,Midlands
+F0128,Synthetic Advisory Firm 128,Partnership,Low,South
+F0129,Synthetic Advisory Firm 129,Limited Company,Medium,London
+F0130,Synthetic Advisory Firm 130,LLP,Medium,Scotland
+F0131,Synthetic Advisory Firm 131,Partnership,High,North
+F0132,Synthetic Advisory Firm 132,Limited Company,Low,Midlands
+F0133,Synthetic Advisory Firm 133,LLP,Medium,South
+F0134,Synthetic Advisory Firm 134,Partnership,Medium,London
+F0135,Synthetic Advisory Firm 135,Limited Company,High,Scotland
+F0136,Synthetic Advisory Firm 136,LLP,Low,North
+F0137,Synthetic Advisory Firm 137,Partnership,Medium,Midlands
+F0138,Synthetic Advisory Firm 138,Limited Company,Medium,South
+F0139,Synthetic Advisory Firm 139,LLP,High,London
+F0140,Synthetic Advisory Firm 140,Partnership,Low,Scotland
+F0141,Synthetic Advisory Firm 141,Limited Company,Medium,North
+F0142,Synthetic Advisory Firm 142,LLP,Medium,Midlands
+F0143,Synthetic Advisory Firm 143,Partnership,High,South
+F0144,Synthetic Advisory Firm 144,Limited Company,Low,London
+F0145,Synthetic Advisory Firm 145,LLP,Medium,Scotland
+F0146,Synthetic Advisory Firm 146,Partnership,Medium,North
+F0147,Synthetic Advisory Firm 147,Limited Company,High,Midlands
+F0148,Synthetic Advisory Firm 148,LLP,Low,South
+F0149,Synthetic Advisory Firm 149,Partnership,Medium,London
+F0150,Synthetic Advisory Firm 150,Limited Company,Medium,Scotland
+F0151,Synthetic Advisory Firm 151,LLP,High,North
+F0152,Synthetic Advisory Firm 152,Partnership,Low,Midlands
+F0153,Synthetic Advisory Firm 153,Limited Company,Medium,South
+F0154,Synthetic Advisory Firm 154,LLP,Medium,London
+F0155,Synthetic Advisory Firm 155,Partnership,High,Scotland
+F0156,Synthetic Advisory Firm 156,Limited Company,Low,North
+F0157,Synthetic Advisory Firm 157,LLP,Medium,Midlands
+F0158,Synthetic Advisory Firm 158,Partnership,Medium,South
+F0159,Synthetic Advisory Firm 159,Limited Company,High,London
+F0160,Synthetic Advisory Firm 160,LLP,Low,Scotland
+F0161,Synthetic Advisory Firm 161,Partnership,Medium,North
+F0162,Synthetic Advisory Firm 162,Limited Company,Medium,Midlands
+F0163,Synthetic Advisory Firm 163,LLP,High,South
+F0164,Synthetic Advisory Firm 164,Partnership,Low,London
+F0165,Synthetic Advisory Firm 165,Limited Company,Medium,Scotland
+F0166,Synthetic Advisory Firm 166,LLP,Medium,North
+F0167,Synthetic Advisory Firm 167,Partnership,High,Midlands
+F0168,Synthetic Advisory Firm 168,Limited Company,Low,South
+F0169,Synthetic Advisory Firm 169,LLP,Medium,London
+F0170,Synthetic Advisory Firm 170,Partnership,Medium,Scotland
+F0171,Synthetic Advisory Firm 171,Limited Company,High,North
+F0172,Synthetic Advisory Firm 172,LLP,Low,Midlands
+F0173,Synthetic Advisory Firm 173,Partnership,Medium,South
+F0174,Synthetic Advisory Firm 174,Limited Company,Medium,London
+F0175,Synthetic Advisory Firm 175,LLP,High,Scotland
+F0176,Synthetic Advisory Firm 176,Partnership,Low,North
+F0177,Synthetic Advisory Firm 177,Limited Company,Medium,Midlands
+F0178,Synthetic Advisory Firm 178,LLP,Medium,South
+F0179,Synthetic Advisory Firm 179,Partnership,High,London
+F0180,Synthetic Advisory Firm 180,Limited Company,Low,Scotland
+F0181,Synthetic Advisory Firm 181,LLP,Medium,North
+F0182,Synthetic Advisory Firm 182,Partnership,Medium,Midlands
+F0183,Synthetic Advisory Firm 183,Limited Company,High,South
+F0184,Synthetic Advisory Firm 184,LLP,Low,London
+F0185,Synthetic Advisory Firm 185,Partnership,Medium,Scotland
+F0186,Synthetic Advisory Firm 186,Limited Company,Medium,North
+F0187,Synthetic Advisory Firm 187,LLP,High,Midlands
+F0188,Synthetic Advisory Firm 188,Partnership,Low,South
+F0189,Synthetic Advisory Firm 189,Limited Company,Medium,London
+F0190,Synthetic Advisory Firm 190,LLP,Medium,Scotland
+F0191,Synthetic Advisory Firm 191,Partnership,High,North
+F0192,Synthetic Advisory Firm 192,Limited Company,Low,Midlands
+F0193,Synthetic Advisory Firm 193,LLP,Medium,South
+F0194,Synthetic Advisory Firm 194,Partnership,Medium,London
+F0195,Synthetic Advisory Firm 195,Limited Company,High,Scotland
+F0196,Synthetic Advisory Firm 196,LLP,Low,North
+F0197,Synthetic Advisory Firm 197,Partnership,Medium,Midlands
+F0198,Synthetic Advisory Firm 198,Limited Company,Medium,South
+F0199,Synthetic Advisory Firm 199,LLP,High,London
+F0200,Synthetic Advisory Firm 200,Partnership,Low,Scotland
+F0201,Synthetic Advisory Firm 201,Limited Company,Medium,North
+F0202,Synthetic Advisory Firm 202,LLP,Medium,Midlands
+F0203,Synthetic Advisory Firm 203,Partnership,High,South
+F0204,Synthetic Advisory Firm 204,Limited Company,Low,London
+F0205,Synthetic Advisory Firm 205,LLP,Medium,Scotland
+F0206,Synthetic Advisory Firm 206,Partnership,Medium,North
+F0207,Synthetic Advisory Firm 207,Limited Company,High,Midlands
+F0208,Synthetic Advisory Firm 208,LLP,Low,South
+F0209,Synthetic Advisory Firm 209,Partnership,Medium,London
+F0210,Synthetic Advisory Firm 210,Limited Company,Medium,Scotland
+F0211,Synthetic Advisory Firm 211,LLP,High,North
+F0212,Synthetic Advisory Firm 212,Partnership,Low,Midlands
+F0213,Synthetic Advisory Firm 213,Limited Company,Medium,South
+F0214,Synthetic Advisory Firm 214,LLP,Medium,London
+F0215,Synthetic Advisory Firm 215,Partnership,High,Scotland
+F0216,Synthetic Advisory Firm 216,Limited Company,Low,North
+F0217,Synthetic Advisory Firm 217,LLP,Medium,Midlands
+F0218,Synthetic Advisory Firm 218,Partnership,Medium,South
+F0219,Synthetic Advisory Firm 219,Limited Company,High,London
+F0220,Synthetic Advisory Firm 220,LLP,Low,Scotland
+F0221,Synthetic Advisory Firm 221,Partnership,Medium,North
+F0222,Synthetic Advisory Firm 222,Limited Company,Medium,Midlands
+F0223,Synthetic Advisory Firm 223,LLP,High,South
+F0224,Synthetic Advisory Firm 224,Partnership,Low,London
+F0225,Synthetic Advisory Firm 225,Limited Company,Medium,Scotland
+F0226,Synthetic Advisory Firm 226,LLP,Medium,North
+F0227,Synthetic Advisory Firm 227,Partnership,High,Midlands
+F0228,Synthetic Advisory Firm 228,Limited Company,Low,South
+F0229,Synthetic Advisory Firm 229,LLP,Medium,London
+F0230,Synthetic Advisory Firm 230,Partnership,Medium,Scotland
+F0231,Synthetic Advisory Firm 231,Limited Company,High,North
+F0232,Synthetic Advisory Firm 232,LLP,Low,Midlands
+F0233,Synthetic Advisory Firm 233,Partnership,Medium,South
+F0234,Synthetic Advisory Firm 234,Limited Company,Medium,London
+F0235,Synthetic Advisory Firm 235,LLP,High,Scotland
+F0236,Synthetic Advisory Firm 236,Partnership,Low,North
+F0237,Synthetic Advisory Firm 237,Limited Company,Medium,Midlands
+F0238,Synthetic Advisory Firm 238,LLP,Medium,South
+F0239,Synthetic Advisory Firm 239,Partnership,High,London
+F0240,Synthetic Advisory Firm 240,Limited Company,Low,Scotland
+F0241,Synthetic Advisory Firm 241,LLP,Medium,North
+F0242,Synthetic Advisory Firm 242,Partnership,Medium,Midlands
+F0243,Synthetic Advisory Firm 243,Limited Company,High,South
+F0244,Synthetic Advisory Firm 244,LLP,Low,London
+F0245,Synthetic Advisory Firm 245,Partnership,Medium,Scotland
+F0246,Synthetic Advisory Firm 246,Limited Company,Medium,North
+F0247,Synthetic Advisory Firm 247,LLP,High,Midlands
+F0248,Synthetic Advisory Firm 248,Partnership,Low,South
+F0249,Synthetic Advisory Firm 249,Limited Company,Medium,London
+F0250,Synthetic Advisory Firm 250,LLP,Medium,Scotland
+F0251,Synthetic Advisory Firm 251,Partnership,High,North
+F0252,Synthetic Advisory Firm 252,Limited Company,Low,Midlands
+F0253,Synthetic Advisory Firm 253,LLP,Medium,South
+F0254,Synthetic Advisory Firm 254,Partnership,Medium,London
+F0255,Synthetic Advisory Firm 255,Limited Company,High,Scotland
+F0256,Synthetic Advisory Firm 256,LLP,Low,North
+F0257,Synthetic Advisory Firm 257,Partnership,Medium,Midlands
+F0258,Synthetic Advisory Firm 258,Limited Company,Medium,South
+F0259,Synthetic Advisory Firm 259,LLP,High,London
+F0260,Synthetic Advisory Firm 260,Partnership,Low,Scotland
+F0261,Synthetic Advisory Firm 261,Limited Company,Medium,North
+F0262,Synthetic Advisory Firm 262,LLP,Medium,Midlands
+F0263,Synthetic Advisory Firm 263,Partnership,High,South
+F0264,Synthetic Advisory Firm 264,Limited Company,Low,London
+F0265,Synthetic Advisory Firm 265,LLP,Medium,Scotland
+F0266,Synthetic Advisory Firm 266,Partnership,Medium,North
+F0267,Synthetic Advisory Firm 267,Limited Company,High,Midlands
+F0268,Synthetic Advisory Firm 268,LLP,Low,South
+F0269,Synthetic Advisory Firm 269,Partnership,Medium,London
+F0270,Synthetic Advisory Firm 270,Limited Company,Medium,Scotland
+F0271,Synthetic Advisory Firm 271,LLP,High,North
+F0272,Synthetic Advisory Firm 272,Partnership,Low,Midlands
+F0273,Synthetic Advisory Firm 273,Limited Company,Medium,South
+F0274,Synthetic Advisory Firm 274,LLP,Medium,London
+F0275,Synthetic Advisory Firm 275,Partnership,High,Scotland
+F0276,Synthetic Advisory Firm 276,Limited Company,Low,North
+F0277,Synthetic Advisory Firm 277,LLP,Medium,Midlands
+F0278,Synthetic Advisory Firm 278,Partnership,Medium,South
+F0279,Synthetic Advisory Firm 279,Limited Company,High,London
+F0280,Synthetic Advisory Firm 280,LLP,Low,Scotland
+F0281,Synthetic Advisory Firm 281,Partnership,Medium,North
+F0282,Synthetic Advisory Firm 282,Limited Company,Medium,Midlands
+F0283,Synthetic Advisory Firm 283,LLP,High,South
+F0284,Synthetic Advisory Firm 284,Partnership,Low,London
+F0285,Synthetic Advisory Firm 285,Limited Company,Medium,Scotland
+F0286,Synthetic Advisory Firm 286,LLP,Medium,North
+F0287,Synthetic Advisory Firm 287,Partnership,High,Midlands
+F0288,Synthetic Advisory Firm 288,Limited Company,Low,South
+F0289,Synthetic Advisory Firm 289,LLP,Medium,London
+F0290,Synthetic Advisory Firm 290,Partnership,Medium,Scotland
+F0291,Synthetic Advisory Firm 291,Limited Company,High,North
+F0292,Synthetic Advisory Firm 292,LLP,Low,Midlands
+F0293,Synthetic Advisory Firm 293,Partnership,Medium,South
+F0294,Synthetic Advisory Firm 294,Limited Company,Medium,London
+F0295,Synthetic Advisory Firm 295,LLP,High,Scotland
+F0296,Synthetic Advisory Firm 296,Partnership,Low,North
+F0297,Synthetic Advisory Firm 297,Limited Company,Medium,Midlands
+F0298,Synthetic Advisory Firm 298,LLP,Medium,South
+F0299,Synthetic Advisory Firm 299,Partnership,High,London
+F0300,Synthetic Advisory Firm 300,Limited Company,Low,Scotland

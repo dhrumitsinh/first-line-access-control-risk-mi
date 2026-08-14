@@ -1,0 +1,45 @@
+Requests = DISTINCTCOUNT(FactAccessRequests[request_id])
+
+Approved Requests = SUM(FactAccessRequests[approved_flag])
+
+Exception Requests = SUM(FactAccessRequests[has_control_exception])
+
+Exception Rate = DIVIDE([Exception Requests], [Requests])
+
+Control Pass Rate = 1 - [Exception Rate]
+
+Completed Requests = SUM(FactAccessRequests[completed_flag])
+
+SLA Met Requests = SUM(FactAccessRequests[sla_met_flag])
+
+SLA Met Rate = DIVIDE([SLA Met Requests], [Completed Requests])
+
+First-Time-Right Requests = SUM(FactAccessRequests[first_time_right_flag])
+
+First-Time-Right Rate = DIVIDE([First-Time-Right Requests], [Requests])
+
+Average Processing Hours = AVERAGE(FactAccessRequests[processing_hours])
+
+Exception Events = COUNTROWS(FactControlExceptions)
+
+Open Exceptions =
+CALCULATE(
+    [Exception Events],
+    FactControlExceptions[remediation_status] = "Open"
+)
+
+High-Severity Events =
+CALCULATE(
+    [Exception Events],
+    FactControlExceptions[severity] = "High"
+)
+
+Baseline Exception Rate =
+CALCULATE([Exception Rate], FactAccessRequests[process_version] = "Baseline")
+
+Enhanced Exception Rate =
+CALCULATE([Exception Rate], FactAccessRequests[process_version] = "Enhanced")
+
+Relative Exception Reduction =
+DIVIDE([Baseline Exception Rate] - [Enhanced Exception Rate], [Baseline Exception Rate])
+

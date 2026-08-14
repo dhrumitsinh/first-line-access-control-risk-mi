@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "requests": 24682,
+    "exception_rate": 0.3829106231261648,
+    "control_pass_rate": 0.6170893768738352,
+    "sla_met_rate": 0.8896722481010534,
+    "first_time_right_rate": 0.7468195446074062,
+    "avg_processing_hours": 21.7,
+    "open_cases": 853
+  },
+  "enhanced": {
+    "requests": 25318,
+    "exception_rate": 0.20748084366853622,
+    "control_pass_rate": 0.7925191563314637,
+    "sla_met_rate": 0.9608853118712274,
+    "first_time_right_rate": 0.8701714195434078,
+    "avg_processing_hours": 15.84,
+    "open_cases": 468
+  },
+  "control_exception_events": 17406,
+  "technical_tickets": 12325,
+  "data_quality_tests": 12
+}
